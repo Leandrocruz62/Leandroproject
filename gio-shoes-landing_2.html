@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Gio Shoes – Tênis Originais | Goiânia e Todo Brasil</title>
+  <meta name="description" content="Tênis originais com entrega no mesmo dia em Goiânia e para todo o Brasil. Air Force, Jordan, Samba OG, NB 9060 e mais. Parcelamento em 12×."/>
+  <meta name="keywords" content="tênis goiânia, sneakers originais, nike, adidas, jordan, new balance, gio shoes"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root{
+      --cream:    #FAF8F4;
+      --ivory:    #F2EFE8;
+      --linen:    #E8E2D8;
+      --sand:     #D4CCC0;
+      --stone:    #A89F94;
+      --ash:      #6B6560;
+      --charcoal: #2C2825;
+      --ink:      #1A1714;
+      --silver:   #C8C4BE;
+      --gold:     #B8A882;
+      --accent:   #2C2825;
+      --red:      #C0392B;
+      --green:    #27795C;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--cream);color:var(--charcoal);font-family:'DM Sans',sans-serif;font-weight:300;line-height:1.65;overflow-x:hidden}
+
+    /* TICKER */
+    .ticker-wrap{background:var(--ink);overflow:hidden;padding:.55rem 0;white-space:nowrap}
+    .ticker-track{display:inline-flex;gap:3rem;animation:ticker 28s linear infinite}
+    .ticker-track span{font-family:'DM Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--silver);font-weight:400}
+    .ticker-track .hi{color:var(--cream)}
+    @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* NAV */
+    nav{position:sticky;top:0;z-index:100;background:var(--cream);border-bottom:1px solid var(--linen);display:flex;align-items:center;justify-content:space-between;padding:.875rem 2.5rem}
+    .nav-logo{display:flex;align-items:baseline;gap:.3rem;text-decoration:none}
+    .nav-logo-g{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--ink);letter-spacing:-.02em;font-style:italic}
+    .nav-logo-rest{font-family:'DM Sans',sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);padding-bottom:.15rem}
+    .nav-links{display:flex;gap:2rem;list-style:none}
+    .nav-links a{color:var(--ash);text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;transition:color .2s}
+    .nav-links a:hover{color:var(--ink)}
+    .nav-right{display:flex;align-items:center;gap:1.25rem}
+    .nav-phone{font-family:'DM Mono',monospace;font-size:.7rem;color:var(--stone);letter-spacing:.06em}
+    .nav-cta{background:var(--ink);color:var(--cream);padding:.5rem 1.25rem;font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background .2s;white-space:nowrap}
+    .nav-cta:hover{background:var(--charcoal)}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+    .hamburger span{display:block;width:22px;height:1px;background:var(--ink)}
+
+    /* TRUST BAR */
+    .trust-bar{background:var(--ivory);border-bottom:1px solid var(--linen);padding:.875rem 2rem;display:flex;justify-content:center;align-items:center;gap:3rem;flex-wrap:wrap}
+    .trust-item{display:flex;align-items:center;gap:.6rem;font-size:.75rem;color:var(--ash);font-weight:400;letter-spacing:.03em}
+    .trust-item svg{color:var(--gold);flex-shrink:0}
+
+    /* HERO */
+    #hero{background:var(--ink);min-height:72vh;display:flex;flex-direction:column;justify-content:flex-end;padding:5rem 2.5rem 4rem;position:relative;overflow:hidden}
+    .hero-grain{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");pointer-events:none;z-index:0}
+    .hero-content{position:relative;z-index:1;max-width:700px}
+    .hero-eyebrow{font-family:'DM Mono',monospace;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem;display:flex;align-items:center;gap:.75rem}
+    .hero-eyebrow::before{content:'';display:block;width:32px;height:1px;background:var(--gold)}
+    .hero-h1{font-family:'Playfair Display',serif;font-size:clamp(3rem,7vw,6rem);font-weight:400;line-height:1.02;color:var(--cream);margin-bottom:1.5rem;letter-spacing:-.02em}
+    .hero-h1 em{font-style:italic;color:var(--sand)}
+    .hero-sub{font-size:.95rem;color:var(--stone);max-width:440px;margin-bottom:2.5rem;line-height:1.8}
+    .hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem}
+    .btn-primary{background:var(--cream);color:var(--ink);padding:.875rem 2rem;font-size:.78rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;border:none;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;transition:all .25s;box-shadow:0 4px 12px rgba(0,0,0,.1);position:relative;overflow:hidden}
+    .btn-primary::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:var(--gold);transition:left .3s;z-index:-1}
+    .btn-primary:hover{background:var(--gold);color:var(--ink);transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.15)}
+    .btn-ghost{background:transparent;border:2px solid var(--cream);color:var(--cream);padding:.875rem 2rem;font-size:.78rem;font-weight:400;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;transition:all .25s}
+    .btn-ghost:hover{border-color:var(--gold);color:var(--gold);background:rgba(184,168,130,.1)}
+    .hero-channels{display:flex;align-items:center;gap:.875rem;flex-wrap:wrap}
+    .hero-ch-label{font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--stone)}
+    .ch-badge{display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .75rem;border:1px solid rgba(255,255,255,.15);font-size:.7rem;color:var(--silver);text-decoration:none;font-weight:400;letter-spacing:.04em;transition:all .2s}
+    .ch-badge:hover{border-color:var(--gold);color:var(--gold)}
+
+    /* BRANDS */
+    .brands-row{background:var(--ivory);border-bottom:1px solid var(--linen);padding:1.5rem 2rem;display:flex;justify-content:center;align-items:center;gap:3rem;flex-wrap:wrap}
+    .brand-name{font-family:'DM Mono',monospace;font-size:.68rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);transition:color .3s;cursor:default}
+    .brand-name:hover{color:var(--stone)}
+
+    /* SECTIONS */
+    section{padding:5rem 2.5rem}
+    .section-inner{max-width:1200px;margin:0 auto}
+    .section-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:2.5rem;gap:1rem;flex-wrap:wrap;padding-bottom:1.25rem;border-bottom:1px solid var(--linen)}
+    .section-eyebrow{font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+    .section-title{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:400;color:var(--ink);letter-spacing:-.01em}
+    .see-all{font-family:'DM Mono',monospace;font-size:.65rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--stone);text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;transition:color .2s;white-space:nowrap}
+    .see-all:hover{color:var(--ink)}
+
+    /* FILTER TABS */
+    .cat-tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:2rem}
+    .cat-tab{background:transparent;border:1px solid var(--linen);color:var(--stone);padding:.35rem .9rem;font-size:.72rem;font-weight:400;letter-spacing:.05em;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s}
+    .cat-tab:hover,.cat-tab.active{border-color:var(--ink);color:var(--ink);background:var(--ivory)}
+
+    /* PRODUCT GRID */
+    .products-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--linen)}
+    .products-grid.cols-3{grid-template-columns:repeat(3,1fr)}
+
+    /* PRODUCT CARD */
+    .pc{background:var(--cream);position:relative;overflow:hidden;transition:all .3s;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.05);animation:slideUp .6s ease-out}
+    @keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    .pc:nth-child(2){animation-delay:.05s}.pc:nth-child(3){animation-delay:.1s}.pc:nth-child(4){animation-delay:.15s}.pc:nth-child(5){animation-delay:.2s}.pc:nth-child(6){animation-delay:.25s}
+    .pc:hover{background:var(--ivory);box-shadow:0 8px 24px rgba(0,0,0,.12);transform:translateY(-4px)}
+    .pc-badge{position:absolute;top:.875rem;left:.875rem;z-index:2;font-family:'DM Mono',monospace;font-size:.6rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:.22rem .55rem;background:var(--ink);color:var(--cream);box-shadow:0 2px 8px rgba(0,0,0,.2);border-radius:2px;animation:pulse 2s infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.8}}
+    .pc-badge.sale{background:var(--red);color:#fff}
+    .pc-badge.new-in{background:var(--gold);color:var(--ink)}
+    .pc-img{aspect-ratio:1;background:linear-gradient(135deg, var(--ivory) 0%, var(--linen) 100%);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;border-bottom:1px solid var(--linen)}
+    .pc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;animation:fadeIn .6s}
+    @keyframes fadeIn{from{opacity:.8}to{opacity:1}}
+    .pc:hover .pc-img img{transform:scale(1.06)}
+    .pc-img-ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:1.5rem}
+    .pc-body{padding:1.25rem}
+    .pc-brand{font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.25rem}
+    .pc-name{font-size:.88rem;font-weight:400;color:var(--ink);margin-bottom:.6rem;line-height:1.35}
+    .pc-prices{display:flex;align-items:baseline;gap:.5rem;margin-bottom:.2rem}
+    .pc-price{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:400;color:var(--ink)}
+    .pc-price-old{font-size:.78rem;color:var(--sand);text-decoration:line-through;font-weight:300}
+    .pc-installment{font-size:.72rem;color:var(--stone);margin-bottom:.75rem;font-weight:300}
+    .pc-delivery{font-size:.7rem;color:var(--stone);margin-bottom:.875rem}
+    .pc-delivery span{color:var(--green);font-weight:500;display:inline-flex;align-items:center;gap:.25rem;background:rgba(39,121,92,.08);padding:.1rem .4rem;border-radius:2px}
+    .pc-actions{display:flex;gap:.5rem}
+    .pc-buy{flex:1;background:var(--ink);border:none;color:var(--cream);padding:.6rem;font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s;text-decoration:none;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .pc-buy::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:var(--charcoal);transition:left .3s;z-index:-1}
+    .pc-buy:hover{background:var(--charcoal);transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.2)}
+    .pc-buy:hover::before{left:0}
+    .pc-wpp{background:transparent;border:1px solid var(--linen);color:var(--stone);padding:.6rem .75rem;cursor:pointer;transition:all .2s;display:flex;align-items:center;justify-content:center;text-decoration:none}
+    .pc-wpp:hover{border-color:#25D366;color:#25D366}
+
+    /* PROMOS */
+    .promo-hero{background:var(--ink);padding:3rem;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;margin-bottom:1px;position:relative;overflow:hidden}
+    .promo-hero::after{content:'SALE';position:absolute;right:-2rem;top:50%;transform:translateY(-50%) rotate(90deg);font-family:'Playfair Display',serif;font-size:8rem;font-weight:700;color:rgba(255,255,255,.03);letter-spacing:-.05em;pointer-events:none}
+    .promo-big{font-family:'Playfair Display',serif;font-size:clamp(4rem,10vw,7rem);font-weight:700;color:var(--cream);line-height:1;margin-bottom:.5rem}
+    .promo-big em{font-style:italic;color:var(--gold)}
+    .promo-h3{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:400;color:var(--cream);margin-bottom:.75rem;letter-spacing:-.01em}
+    .promo-p{font-size:.88rem;color:var(--stone);max-width:340px;line-height:1.8;margin-bottom:1.5rem}
+    .promo-table{border:1px solid rgba(255,255,255,.1);padding:1.5rem;display:flex;flex-direction:column;gap:.65rem}
+    .promo-row{display:flex;justify-content:space-between;align-items:center;padding-bottom:.65rem;border-bottom:1px solid rgba(255,255,255,.08);font-size:.83rem}
+    .promo-row:last-child{border-bottom:none;padding-bottom:0}
+    .promo-row .label{color:var(--stone)}
+    .promo-row .value{font-family:'DM Mono',monospace;color:var(--gold);font-weight:500;font-size:.78rem;letter-spacing:.04em}
+    .promo-row .value.green{color:#4ADE80}
+    .promo-mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--linen)}
+    .promo-mini{background:var(--ivory);padding:2rem}
+    .promo-mini-num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:400;color:var(--ink);margin-bottom:.4rem}
+    .promo-mini-num em{font-style:italic}
+    .promo-mini-title{font-size:.9rem;font-weight:500;color:var(--ink);margin-bottom:.4rem}
+    .promo-mini-desc{font-size:.78rem;color:var(--stone);line-height:1.65;margin-bottom:1.25rem;font-weight:300}
+    .btn-sm{background:var(--ink);color:var(--cream);padding:.55rem 1.25rem;font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s;text-decoration:none;display:inline-flex;align-items:center}
+    .btn-sm:hover{background:var(--charcoal)}
+    .btn-sm-outline{background:transparent;border:1px solid var(--linen);color:var(--ash);padding:.55rem 1.25rem;font-size:.72rem;font-weight:400;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s;text-decoration:none;display:inline-flex;align-items:center}
+    .btn-sm-outline:hover{border-color:var(--ink);color:var(--ink)}
+
+    /* FRETE */
+    #frete{background:var(--ivory)}
+    .freight-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+    .freight-intro{font-size:.88rem;color:var(--ash);line-height:1.8;margin-bottom:.5rem;font-weight:300}
+    .freight-cards{display:flex;flex-direction:column;gap:1px;background:var(--linen);margin-top:1.5rem}
+    .freight-card{background:var(--cream);padding:1.25rem;display:flex;align-items:center;gap:1.125rem;transition:background .2s;border-left:3px solid transparent}
+    .freight-card.active,.freight-card:hover{background:var(--ivory);border-left-color:var(--gold)}
+    .freight-card-icon{width:36px;height:36px;border:1px solid var(--linen);display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0}
+    .freight-card-info{flex:1}
+    .freight-card-name{font-size:.82rem;font-weight:500;color:var(--ink)}
+    .freight-card-time{font-size:.72rem;color:var(--stone);font-weight:300}
+    .freight-card-price{font-family:'Playfair Display',serif;font-size:1rem;color:var(--ink)}
+    .form-group{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.875rem}
+    .form-label{font-family:'DM Mono',monospace;font-size:.62rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--stone)}
+    .form-input,.form-select{background:var(--cream);border:1px solid var(--linen);color:var(--ink);padding:.8rem 1rem;font-size:.88rem;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .25s;width:100%;font-weight:300}
+    .form-input:focus,.form-select:focus{border-color:var(--gold)}
+    .form-select{cursor:pointer;appearance:none}
+    .freight-result{margin-top:1.25rem;background:var(--cream);border:1px solid var(--gold);padding:1.375rem;display:none}
+    .freight-result.visible{display:block}
+    .freight-result-header{font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:.875rem}
+    .freight-result-item{display:flex;justify-content:space-between;align-items:center;padding:.65rem 0;border-bottom:1px solid var(--linen)}
+    .freight-result-item:last-child{border-bottom:none}
+    .freight-result-name{font-size:.83rem;color:var(--ink);font-weight:400}
+    .freight-result-time{font-size:.7rem;color:var(--stone);font-weight:300}
+    .freight-result-price{font-family:'Playfair Display',serif;font-size:1rem;color:var(--ink)}
+
+    /* PAYMENT */
+    #pagamento{background:var(--cream)}
+    .payment-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--linen)}
+    .payment-card{background:var(--ivory);padding:2rem;transition:background .25s}
+    .payment-card:hover{background:var(--cream)}
+    .payment-icon{font-size:1.75rem;margin-bottom:.875rem;display:block}
+    .payment-name{font-size:.9rem;font-weight:500;color:var(--ink);margin-bottom:.4rem}
+    .payment-desc{font-size:.78rem;color:var(--stone);line-height:1.6;font-weight:300}
+
+    /* CONTATO */
+    #contato{background:var(--ink)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+    .contact-h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:400;color:var(--cream);line-height:1.1;letter-spacing:-.02em;margin-bottom:1.5rem}
+    .contact-h2 em{font-style:italic;color:var(--gold)}
+    .contact-p{font-size:.88rem;color:var(--stone);line-height:1.8;margin-bottom:2rem;font-weight:300}
+    .wpp-btn{display:inline-flex;align-items:center;gap:.75rem;background:#25D366;color:#fff;padding:.95rem 2rem;font-size:.8rem;font-weight:500;text-decoration:none;letter-spacing:.06em;text-transform:uppercase;transition:all .3s;box-shadow:0 4px 12px rgba(37,211,102,.2)}
+    .wpp-btn:hover{background:#1fa857;transform:translateY(-2px);box-shadow:0 6px 20px rgba(37,211,102,.3)}
+    .contact-box{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);padding:2rem;margin-bottom:1px}
+    .contact-box-label{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:1.25rem}
+    .contact-row{display:flex;justify-content:space-between;align-items:center;padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.83rem}
+    .contact-row:last-child{border-bottom:none}
+    .contact-row .k{color:var(--stone);font-weight:300}
+    .contact-row .v{color:var(--silver);font-family:'DM Mono',monospace;font-size:.75rem}
+    .contact-row a{color:var(--gold);text-decoration:none;font-family:'DM Mono',monospace;font-size:.72rem;transition:opacity .2s}
+    .contact-row a:hover{opacity:.7}
+
+    /* FOOTER */
+    footer{background:var(--charcoal);border-top:1px solid rgba(255,255,255,.06);padding:3rem 2.5rem 2rem}
+    .footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.06)}
+    .footer-logo{display:flex;align-items:baseline;gap:.3rem;margin-bottom:.875rem;text-decoration:none}
+    .footer-logo-g{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--cream);font-style:italic}
+    .footer-logo-rest{font-family:'DM Sans',sans-serif;font-size:.65rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);padding-bottom:.1rem}
+    .footer-tagline{font-size:.78rem;color:var(--stone);line-height:1.65;font-weight:300;max-width:220px}
+    .footer-socials{display:flex;gap:.875rem;margin-top:1.25rem}
+    .footer-socials a{color:var(--stone);transition:color .2s;display:flex;align-items:center}
+    .footer-socials a:hover{color:var(--gold)}
+    .footer-col-title{font-family:'DM Mono',monospace;font-size:.6rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--stone);margin-bottom:1rem}
+    .footer-links{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+    .footer-links a{font-size:.8rem;color:var(--stone);text-decoration:none;transition:color .2s;font-weight:300}
+    .footer-links a:hover{color:var(--cream)}
+    .footer-bottom{max-width:1200px;margin:1.5rem auto 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+    .footer-copy{font-size:.7rem;color:var(--ash);font-weight:300}
+    .footer-badges{display:flex;gap:.65rem}
+    .footer-badge{font-family:'DM Mono',monospace;font-size:.56rem;letter-spacing:.08em;padding:.18rem .55rem;border:1px solid rgba(255,255,255,.1);color:var(--stone)}
+
+    /* FLOAT WPP */
+    .float-wpp{position:fixed;bottom:2rem;right:2rem;width:52px;height:52px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 22px rgba(37,211,102,.3);z-index:300;transition:all .3s;animation:float-bounce 3s infinite}
+    .float-wpp:hover{transform:scale(1.12);box-shadow:0 6px 28px rgba(37,211,102,.4)}
+    @keyframes float-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+    /* TOAST */
+    .toast{position:fixed;bottom:5rem;right:2rem;background:var(--ink);border:1px solid var(--gold);color:var(--cream);padding:.875rem 1.5rem;font-size:.78rem;z-index:400;transform:translateX(130%);transition:transform .4s;font-family:'DM Mono',monospace;letter-spacing:.04em}
+    .toast.show{transform:translateX(0)}
+
+    /* REVEAL */
+    @media(prefers-reduced-motion:no-preference){
+      .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+      .reveal.visible{opacity:1;transform:translateY(0)}
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:1024px){
+      .products-grid{grid-template-columns:repeat(3,1fr)}
+      .payment-grid{grid-template-columns:repeat(2,1fr)}
+      .footer-inner{grid-template-columns:1fr 1fr;gap:2rem}
+    }
+    @media(max-width:768px){
+      nav{padding:.875rem 1.25rem}
+      .nav-links,.nav-phone,.nav-cta{display:none}
+      .hamburger{display:flex}
+      .nav-links.open{display:flex;flex-direction:column;position:fixed;inset:0;top:57px;background:var(--cream);padding:2rem 1.5rem;gap:1.5rem;z-index:99;border-top:1px solid var(--linen)}
+      .nav-links.open a{font-size:1rem;color:var(--ink)}
+      section{padding:3.5rem 1.25rem}
+      .promo-hero{grid-template-columns:1fr;padding:2rem}
+      .promo-mini-grid{grid-template-columns:1fr}
+      .freight-wrapper,.contact-grid{grid-template-columns:1fr;gap:2.5rem}
+      .products-grid,.products-grid.cols-3{grid-template-columns:repeat(2,1fr)}
+      .brands-row{gap:1.75rem}
+      .trust-bar{gap:1.5rem}
+      .footer-inner{grid-template-columns:1fr;gap:2rem}
+      .footer-bottom{flex-direction:column;align-items:flex-start}
+      #hero{padding:4rem 1.25rem 3rem}
+    }
+    @media(max-width:480px){
+      .hero-h1{font-size:2.6rem}
+      .hero-actions{flex-direction:column;align-items:stretch}
+      .btn-primary,.btn-ghost{justify-content:center}
+      .products-grid,.products-grid.cols-3{grid-template-columns:1fr 1fr}
+      .payment-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="hi">🚚 Frete Grátis para todo o Brasil</span>
+    <span>·</span><span>Air Force</span><span>·</span><span>Jordan</span><span>·</span><span>Samba OG</span><span>·</span><span>NB 9060</span><span>·</span><span>Dunk SB</span><span>·</span><span>Ultraboost</span><span>·</span>
+    <span class="hi">12× sem juros</span><span>·</span><span>Entrega hoje em Goiânia</span><span>·</span><span>TikTok Shop</span><span>·</span><span>Shopee</span><span>·</span>
+    <span class="hi">🚚 Frete Grátis para todo o Brasil</span>
+    <span>·</span><span>Air Force</span><span>·</span><span>Jordan</span><span>·</span><span>Samba OG</span><span>·</span><span>NB 9060</span><span>·</span><span>Dunk SB</span><span>·</span><span>Ultraboost</span><span>·</span>
+    <span class="hi">12× sem juros</span><span>·</span><span>Entrega hoje em Goiânia</span><span>·</span><span>TikTok Shop</span><span>·</span><span>Shopee</span><span>·</span>
+  </div>
+</div>
+
+<!-- FLOAT WPP -->
+<a href="https://api.whatsapp.com/send?phone=5562998469199&text=Olá!%20Vim%20pelo%20site%20da%20Gio%20Shoes!" class="float-wpp" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="25" height="25" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+</a>
+
+<div class="toast" id="toast"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <span class="nav-logo-g">Gio</span>
+    <span class="nav-logo-rest">Shoes</span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#lancamentos">Lançamentos</a></li>
+    <li><a href="#casuais">Casuais</a></li>
+    <li><a href="#esportivos">Esportivos</a></li>
+    <li><a href="#infantil">Infantil</a></li>
+    <li><a href="#frete">Entrega</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <div class="nav-right">
+    <span class="nav-phone">(62) 99846-9199</span>
+    <a href="https://gioshoes.myshopify.com" target="_blank" class="nav-cta">Loja Online →</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Frete Grátis para todo o Brasil</div>
+  <div class="trust-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>Trocas e devoluções em até 7 dias</div>
+  <div class="trust-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Satisfação garantida ou dinheiro de volta</div>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Goiânia · Dropshipping Nacional · Originais</p>
+    <h1 class="hero-h1">Tênis que<br /><em>falam</em><br />por você</h1>
+    <p class="hero-sub">Air Force, Jordan, Samba OG, NB 9060 e muito mais. Entrega no mesmo dia em Goiânia — Brasil inteiro em até 5 dias úteis.</p>
+    <div class="hero-actions">
+      <a href="#lancamentos" class="btn-primary">Ver lançamentos</a>
+      <a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20um%20orçamento!" target="_blank" class="btn-ghost">Orçamento via WhatsApp</a>
+    </div>
+    <div class="hero-channels">
+      <span class="hero-ch-label">Também em:</span>
+      <a href="https://tiktok.com/@gioshoes" target="_blank" class="ch-badge">TikTok Shop</a>
+      <a href="https://instagram.com/gioshoes" target="_blank" class="ch-badge">Instagram</a>
+      <a href="https://shopee.com.br/gioshoes" target="_blank" class="ch-badge">Shopee</a>
+      <a href="https://gioshoes.myshopify.com" target="_blank" class="ch-badge">Shopify</a>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<div class="brands-row">
+  <span class="brand-name">Nike</span>
+  <span class="brand-name">Adidas</span>
+  <span class="brand-name">New Balance</span>
+  <span class="brand-name">Jordan</span>
+  <span class="brand-name">Vans</span>
+  <span class="brand-name">Puma</span>
+  <span class="brand-name">Mizuno</span>
+  <span class="brand-name">Asics</span>
+  <span class="brand-name">Converse</span>
+</div>
+
+<!-- LANÇAMENTOS -->
+<section id="lancamentos" style="background:var(--cream)">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div><p class="section-eyebrow">Novidades</p><h2 class="section-title">Lançamentos</h2></div>
+      <a href="https://gioshoes.myshopify.com/collections/lancamentos" target="_blank" class="see-all">Ver todos →</a>
+    </div>
+    <div class="products-grid">
+
+      <div class="pc reveal">
+        <span class="pc-badge">−20%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Trainer High Luxury" /></div>
+        <div class="pc-body">
+          <p class="pc-brand">Vintage · Casual</p>
+          <p class="pc-name">Trainer High Luxury — Design Vintage</p>
+          <div class="pc-prices"><span class="pc-price">R$ 239,99</span><span class="pc-price-old">R$ 299,99</span></div>
+          <p class="pc-installment">ou 12× de R$ 24,31</p>
+          <p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p>
+          <div class="pc-actions">
+            <a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a>
+            <a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Trainer%20High%20Luxury!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <span class="pc-badge">−26%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="NB 9060 PREMIUM" /></div>
+        <div class="pc-body">
+          <p class="pc-brand">New Balance</p>
+          <p class="pc-name">NB 9060 PREMIUM — Estilo Futuro Retrô</p>
+          <div class="pc-prices"><span class="pc-price">R$ 199,99</span><span class="pc-price-old">R$ 269,99</span></div>
+          <p class="pc-installment">ou 12× de R$ 20,26</p>
+          <p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p>
+          <div class="pc-actions">
+            <a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a>
+            <a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20NB%209060!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <span class="pc-badge">−17%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="Samba OG" /></div>
+        <div class="pc-body">
+          <p class="pc-brand">Adidas</p>
+          <p class="pc-name">Samba OG — Branco, Rosa e Sola Caramelo</p>
+          <div class="pc-prices"><span class="pc-price">R$ 189,99</span><span class="pc-price-old">R$ 229,99</span></div>
+          <p class="pc-installment">ou 12× de R$ 19,25</p>
+          <p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p>
+          <div class="pc-actions">
+            <a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a>
+            <a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Samba%20OG!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <span class="pc-badge sale">−22%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1605733175580-60af64c3abf6?w=500&h=500&fit=crop" alt="Air Jordan TS20" /></div>
+        <div class="pc-body">
+          <p class="pc-brand">Jordan</p>
+          <p class="pc-name">Air Jordan TS20 PREMIUM + Acessórios Exclusivos</p>
+          <div class="pc-prices"><span class="pc-price">R$ 249,99</span><span class="pc-price-old">R$ 319,99</span></div>
+          <p class="pc-installment">ou 12× de R$ 25,33</p>
+          <p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p>
+          <div class="pc-actions">
+            <a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a>
+            <a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Air%20Jordan%20TS20!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−19%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Nike Waffle Runner" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike</p><p class="pc-name">Waffle Runner — Cinza Turquesa</p><div class="pc-prices"><span class="pc-price">R$ 229,99</span><span class="pc-price-old">R$ 279,99</span></div><p class="pc-installment">ou 12× de R$ 23,33</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Waffle%20Runner!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−21%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="New Balance 530" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">New Balance</p><p class="pc-name">530 — Branco Rosa Exclusivo</p><div class="pc-prices"><span class="pc-price">R$ 209,99</span><span class="pc-price-old">R$ 269,99</span></div><p class="pc-installment">ou 12× de R$ 21,30</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20NB%20530!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−24%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Nike TN Plus" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike</p><p class="pc-name">TN Plus — Clássico Cinza Branco</p><div class="pc-prices"><span class="pc-price">R$ 179,99</span><span class="pc-price-old">R$ 239,99</span></div><p class="pc-installment">ou 12× de R$ 18,23</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20TN%20Plus!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−15%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="Nike Air Force Rosa" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike · Kids</p><p class="pc-name">Air Force Infantil — Rosa Exclusivo</p><div class="pc-prices"><span class="pc-price">R$ 159,99</span><span class="pc-price-old">R$ 189,99</span></div><p class="pc-installment">ou 12× de R$ 16,21</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Air%20Force%20Rosa!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROMOÇÕES -->
+<section id="promocoes" style="background:var(--ivory);padding-top:0">
+  <div class="section-inner" style="padding-top:5rem">
+    <div class="section-header reveal">
+      <div><p class="section-eyebrow">Ofertas</p><h2 class="section-title">Promoções da semana</h2></div>
+    </div>
+    <div class="promo-hero reveal">
+      <div>
+        <div class="promo-big">−<em>30</em>%</div>
+        <h3 class="promo-h3">Segundo par com desconto</h3>
+        <p class="promo-p">Compre 2 pares e leve 30% de desconto no segundo. Válido para todo o catálogo, incluindo drop nacional.</p>
+        <a href="https://gioshoes.myshopify.com" target="_blank" class="btn-primary" style="background:var(--cream);color:var(--ink)">Aproveitar na loja</a>
+      </div>
+      <div class="promo-table">
+        <div class="promo-row"><span class="label">2 pares</span><span class="value">−30% OFF</span></div>
+        <div class="promo-row"><span class="label">3 pares</span><span class="value">−40% OFF</span></div>
+        <div class="promo-row"><span class="label">Acima de R$ 300</span><span class="value green">Frete Grátis</span></div>
+        <div class="promo-row"><span class="label">PIX à vista</span><span class="value">−5% extra</span></div>
+      </div>
+    </div>
+    <div class="promo-mini-grid" style="margin-top:1px">
+      <div class="promo-mini reveal">
+        <div class="promo-mini-num"><em>PIX</em></div>
+        <h3 class="promo-mini-title">5% à vista</h3>
+        <p class="promo-mini-desc">Pague com PIX e ganhe 5% de desconto imediato em qualquer produto ou canal de vendas.</p>
+        <a href="https://gioshoes.myshopify.com" target="_blank" class="btn-sm">Comprar com PIX</a>
+      </div>
+      <div class="promo-mini reveal">
+        <div class="promo-mini-num">12<em>×</em></div>
+        <h3 class="promo-mini-title">Sem juros no cartão</h3>
+        <p class="promo-mini-desc">Parcelamento em até 12× sem juros via Mercado Pago na loja Shopify. Todas as bandeiras.</p>
+        <a href="https://gioshoes.myshopify.com" target="_blank" class="btn-sm">Parcelar agora</a>
+      </div>
+      <div class="promo-mini reveal">
+        <div class="promo-mini-num" style="font-size:2rem">Grátis</div>
+        <h3 class="promo-mini-title">Frete grátis acima de R$ 300</h3>
+        <p class="promo-mini-desc">Compras acima de R$ 300 têm frete grátis para qualquer estado do Brasil via dropshipping nacional.</p>
+        <a href="#frete" class="btn-sm-outline">Calcular frete</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASUAIS -->
+<section id="casuais" style="background:var(--cream)">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div><p class="section-eyebrow">Categoria</p><h2 class="section-title">Casuais</h2></div>
+      <a href="https://gioshoes.myshopify.com/collections/casuais" target="_blank" class="see-all">Ver todos →</a>
+    </div>
+    <div class="cat-tabs">
+      <button class="cat-tab active">Todos</button>
+      <button class="cat-tab">Nike</button>
+      <button class="cat-tab">Adidas</button>
+      <button class="cat-tab">Vans</button>
+      <button class="cat-tab">New Balance</button>
+      <button class="cat-tab">Jordan</button>
+    </div>
+    <div class="products-grid">
+
+      <div class="pc reveal"><span class="pc-badge">−20%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Nike Superstar" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike</p><p class="pc-name">Superstar — O Clássico Atemporal</p><div class="pc-prices"><span class="pc-price">R$ 159,99</span><span class="pc-price-old">R$ 199,99</span></div><p class="pc-installment">ou 12× de R$ 16,21</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Superstar!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−18%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="Adidas Samba" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Adidas</p><p class="pc-name">Samba OG — Clássico Atemporal</p><div class="pc-prices"><span class="pc-price">R$ 179,99</span><span class="pc-price-old">R$ 219,99</span></div><p class="pc-installment">ou 12× de R$ 18,23</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Samba%20OG%20Clássico!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−16%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1549887534-f81065249310?w=500&h=500&fit=crop" alt="Vans Old Skool" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Vans</p><p class="pc-name">Old Skool — O Ícone do Streetwear</p><div class="pc-prices"><span class="pc-price">R$ 159,99</span><span class="pc-price-old">R$ 189,99</span></div><p class="pc-installment">ou 12× de R$ 16,21</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Vans%20Old%20Skool!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−14%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="Adidas Campus" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Adidas</p><p class="pc-name">Campus 00s — O Clássico Urbano Autêntico</p><div class="pc-prices"><span class="pc-price">R$ 179,99</span><span class="pc-price-old">R$ 209,99</span></div><p class="pc-installment">ou 12× de R$ 18,23</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Campus%2000s!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−13%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Nike Dunk" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike</p><p class="pc-name">Dunk SB Explorer PREMIUM — Preto e Branco</p><div class="pc-prices"><span class="pc-price">R$ 279,99</span><span class="pc-price-old">R$ 319,99</span></div><p class="pc-installment">ou 12× de R$ 28,37</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Dunk%20SB%20Explorer!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−14%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1549887534-f81065249310?w=500&h=500&fit=crop" alt="Vans Knu Skool" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Vans</p><p class="pc-name">Knu Skool — Estilo Ousado</p><div class="pc-prices"><span class="pc-price">R$ 179,99</span><span class="pc-price-old">R$ 209,00</span></div><p class="pc-installment">ou 12× de R$ 18,23</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Knu%20Skool!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−21%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="New Balance 530" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">New Balance</p><p class="pc-name">530 — Branco Rosa Exclusivo</p><div class="pc-prices"><span class="pc-price">R$ 209,99</span><span class="pc-price-old">R$ 269,99</span></div><p class="pc-installment">ou 12× de R$ 21,30</p><p class="pc-delivery">Goiânia: <span>hoje</span> · Brasil: 2–5 dias</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20NB%20530!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+    </div>
+    <div style="text-align:center;margin-top:2.5rem">
+      <a href="https://gioshoes.myshopify.com/collections/casuais" target="_blank" class="btn-sm-outline">Ver catálogo completo de casuais →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ESPORTIVOS -->
+<section id="esportivos" style="background:var(--ivory)">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div><p class="section-eyebrow">Performance</p><h2 class="section-title">Esportivos</h2></div>
+      <a href="https://gioshoes.myshopify.com/collections/esportivos" target="_blank" class="see-all">Ver todos →</a>
+    </div>
+    <div class="products-grid">
+
+      <div class="pc reveal"><span class="pc-badge">−23%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Nike TN Plus" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike</p><p class="pc-name">TN Plus — Estilo Inconfundível</p><div class="pc-prices"><span class="pc-price">R$ 175,99</span><span class="pc-price-old">R$ 229,99</span></div><p class="pc-installment">ou 12× de R$ 17,83</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span> · Todo Brasil</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20TN%20Plus!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−18%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="Adidas Ultraboost" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Adidas</p><p class="pc-name">Ultraboost 21 — Performance e Estilo</p><div class="pc-prices"><span class="pc-price">R$ 179,99</span><span class="pc-price-old">R$ 219,99</span></div><p class="pc-installment">ou 12× de R$ 18,23</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span> · Todo Brasil</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Ultraboost!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−17%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="Mizuno Wave" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Mizuno</p><p class="pc-name">Wave Prophecy 8 — Alta Performance</p><div class="pc-prices"><span class="pc-price">R$ 199,99</span><span class="pc-price-old">R$ 239,99</span></div><p class="pc-installment">ou 12× de R$ 20,26</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span> · Todo Brasil</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Wave%20Prophecy!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−17%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Nike Zoom" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike</p><p class="pc-name">Zoom Invincible Run 3 PREMIUM — Conforto Imbatível</p><div class="pc-prices"><span class="pc-price">R$ 189,99</span><span class="pc-price-old">R$ 229,99</span></div><p class="pc-installment">ou 12× de R$ 19,25</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span> · Todo Brasil</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Zoom%20Invincible!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−19%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Nike Waffle Runner" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike</p><p class="pc-name">Waffle Runner — Cinza Turquesa</p><div class="pc-prices"><span class="pc-price">R$ 229,99</span><span class="pc-price-old">R$ 279,99</span></div><p class="pc-installment">ou 12× de R$ 23,33</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span> · Todo Brasil</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Waffle%20Runner!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−21%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="New Balance Cinza Turquesa" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">New Balance</p><p class="pc-name">NB Cinza Turquesa — Estilo Moderno & Performance</p><div class="pc-prices"><span class="pc-price">R$ 199,99</span><span class="pc-price-old">R$ 249,99</span></div><p class="pc-installment">ou 12× de R$ 20,26</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span> · Todo Brasil</p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20NB%20Cinza%20Turquesa!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- INFANTIL -->
+<section id="infantil" style="background:var(--cream)">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div><p class="section-eyebrow">Kids</p><h2 class="section-title">Infantil</h2></div>
+      <a href="https://gioshoes.myshopify.com/collections/infantil" target="_blank" class="see-all">Ver todos →</a>
+    </div>
+    <div class="products-grid cols-3" style="grid-template-columns:repeat(3,1fr)">
+
+      <div class="pc reveal"><span class="pc-badge">−12%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1605733175580-60af64c3abf6?w=500&h=500&fit=crop" alt="Jordan Infantil" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Jordan · Kids</p><p class="pc-name">Air Jordan Infantil — Cores Clássicas</p><div class="pc-prices"><span class="pc-price">R$ 149,99</span><span class="pc-price-old">R$ 169,99</span></div><p class="pc-installment">ou 12× de R$ 15,19</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span></p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Jordan%20Infantil!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−12%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Nike Air Force Infantil" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike · Kids</p><p class="pc-name">Air Force Infantil — Branco e Preto</p><div class="pc-prices"><span class="pc-price">R$ 149,99</span><span class="pc-price-old">R$ 169,99</span></div><p class="pc-installment">ou 12× de R$ 15,19</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span></p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Air%20Force%20Infantil!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−17%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1549887534-f81065249310?w=500&h=500&fit=crop" alt="Vans Old Skool Infantil" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Vans · Kids</p><p class="pc-name">Old Skool Infantil — Estilo e Durabilidade</p><div class="pc-prices"><span class="pc-price">R$ 149,99</span><span class="pc-price-old">R$ 179,99</span></div><p class="pc-installment">ou 12× de R$ 15,19</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span></p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Old%20Skool%20Infantil!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+      <div class="pc reveal"><span class="pc-badge">−15%</span>
+        <div class="pc-img"><img src="https://images.unsplash.com/photo-1595777707802-c8a0f3a59ffd?w=500&h=500&fit=crop" alt="Nike Air Force Rosa Kids" style="width:100%;height:100%;object-fit:cover" /></div>
+        <div class="pc-body"><p class="pc-brand">Nike · Kids</p><p class="pc-name">Air Force Infantil — Rosa Exclusivo</p><div class="pc-prices"><span class="pc-price">R$ 159,99</span><span class="pc-price-old">R$ 189,99</span></div><p class="pc-installment">ou 12× de R$ 16,21</p><p class="pc-delivery">Entrega: <span>2–5 dias úteis</span></p><div class="pc-actions"><a href="https://gioshoes.myshopify.com" target="_blank" class="pc-buy">Comprar</a><a href="https://api.whatsapp.com/send?phone=5562998469199&text=Quero%20o%20Air%20Force%20Rosa%20Infantil!" target="_blank" class="pc-wpp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg></a></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FRETE -->
+<section id="frete">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div><p class="section-eyebrow">Entrega</p><h2 class="section-title">Calcular frete</h2></div>
+    </div>
+    <div class="freight-wrapper">
+      <div class="reveal">
+        <p class="freight-intro">Em Goiânia entregamos via motoboy no mesmo dia. Para o Brasil inteiro, nosso estoque nacional garante entrega em até 5 dias úteis. Pedidos acima de R$ 300 têm frete grátis automático.</p>
+        <div class="freight-cards">
+          <div class="freight-card active">
+            <div class="freight-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17H3v-4l2-5h9l4 4h1a2 2 0 012 2v3h-2m-4 0H9"/></svg></div>
+            <div class="freight-card-info"><p class="freight-card-name">Motoboy — Goiânia</p><p class="freight-card-time">Mesmo dia, até 4h</p></div>
+            <span class="freight-card-price">R$ 15</span>
+          </div>
+          <div class="freight-card">
+            <div class="freight-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+            <div class="freight-card-info"><p class="freight-card-name">Drop Nacional (PAC)</p><p class="freight-card-time">3–5 dias úteis · Todo Brasil</p></div>
+            <span class="freight-card-price">Calc.</span>
+          </div>
+          <div class="freight-card">
+            <div class="freight-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+            <div class="freight-card-info"><p class="freight-card-name">SEDEX Express</p><p class="freight-card-time">1–2 dias úteis</p></div>
+            <span class="freight-card-price">Calc.</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="form-group"><label class="form-label" for="fCep">CEP</label><input class="form-input" type="text" id="fCep" placeholder="00000-000" maxlength="9"/></div>
+        <div class="form-group"><label class="form-label" for="fState">Estado</label>
+          <select class="form-select" id="fState">
+            <option value="">Selecione seu estado</option>
+            <option value="GO">Goiás (GO)</option>
+            <option value="SP">São Paulo (SP)</option>
+            <option value="RJ">Rio de Janeiro (RJ)</option>
+            <option value="MG">Minas Gerais (MG)</option>
+            <option value="DF">Distrito Federal (DF)</option>
+            <option value="PR">Paraná (PR)</option>
+            <option value="SC">Santa Catarina (SC)</option>
+            <option value="RS">Rio Grande do Sul (RS)</option>
+            <option value="BA">Bahia (BA)</option>
+            <option value="AM">Amazonas (AM)</option>
+            <option value="outros">Outros estados</option>
+          </select>
+        </div>
+        <div class="form-group"><label class="form-label" for="fTotal">Valor do pedido (R$)</label><input class="form-input" type="number" id="fTotal" placeholder="Ex: 299" min="0"/></div>
+        <button class="btn-sm" onclick="calcFrete()" style="width:100%;justify-content:center;padding:.8rem">Calcular frete</button>
+        <div class="freight-result" id="fResult">
+          <p class="freight-result-header">Opções disponíveis</p>
+          <div id="fItems"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGAMENTO -->
+<section id="pagamento" style="background:var(--ivory)">
+  <div class="section-inner">
+    <div class="section-header reveal"><div><p class="section-eyebrow">Pagamento</p><h2 class="section-title">Como você prefere pagar?</h2></div></div>
+    <div class="payment-grid">
+      <div class="payment-card reveal"><span class="payment-icon">💳</span><p class="payment-name">Cartão — 12× sem juros</p><p class="payment-desc">Visa, Mastercard, Elo, Amex. Parcelamento via Mercado Pago na loja Shopify.</p></div>
+      <div class="payment-card reveal"><span class="payment-icon">⚡</span><p class="payment-name">PIX — 5% de desconto</p><p class="payment-desc">Pagamento instantâneo com 5% off. Aprovação na hora, 24 horas por dia.</p></div>
+      <div class="payment-card reveal"><span class="payment-icon">🛒</span><p class="payment-name">TikTok Shop / Shopee</p><p class="payment-desc">Compre diretamente nas plataformas com proteção nativa do comprador.</p></div>
+      <div class="payment-card reveal"><span class="payment-icon">💬</span><p class="payment-name">Via WhatsApp</p><p class="payment-desc">Para pedidos em Goiânia. PIX, dinheiro ou maquininha. Entrega no mesmo dia.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="reveal">
+        <h2 class="contact-h2">Dúvidas?<br /><em>A gente resolve.</em></h2>
+        <p class="contact-p">Nossa equipe responde rápido e ajuda você a escolher o par certo, no tamanho e modelo ideal. Atendimento humanizado, sem bot.</p>
+        <a href="https://api.whatsapp.com/send?phone=5562998469199&text=Olá!%20Vim%20pelo%20site%20da%20Gio%20Shoes!" target="_blank" class="wpp-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/></svg>
+          Falar no WhatsApp
+        </a>
+      </div>
+      <div class="reveal">
+        <div class="contact-box">
+          <p class="contact-box-label">Atendimento</p>
+          <div class="contact-row"><span class="k">Segunda a Sexta</span><span class="v">09h – 19h</span></div>
+          <div class="contact-row"><span class="k">Sábado</span><span class="v">09h – 14h</span></div>
+          <div class="contact-row"><span class="k">Domingo</span><span class="v">Fechado</span></div>
+          <div class="contact-row"><span class="k">WhatsApp</span><span class="v">(62) 99846-9199</span></div>
+        </div>
+        <div class="contact-box">
+          <p class="contact-box-label">Canais de venda</p>
+          <div class="contact-row"><span class="k">Shopify</span><a href="https://gioshoes.myshopify.com" target="_blank">Acessar loja →</a></div>
+          <div class="contact-row"><span class="k">TikTok Shop</span><a href="https://tiktok.com/@gioshoes" target="_blank">@gioshoes →</a></div>
+          <div class="contact-row"><span class="k">Instagram</span><a href="https://instagram.com/gioshoes" target="_blank">@gioshoes →</a></div>
+          <div class="contact-row"><span class="k">Shopee</span><a href="https://shopee.com.br/gioshoes" target="_blank">Ver loja →</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <a href="#" class="footer-logo">
+        <span class="footer-logo-g">Gio</span>
+        <span class="footer-logo-rest">Shoes</span>
+      </a>
+      <p class="footer-tagline">Tênis originais com entrega rápida em Goiânia e para todo o Brasil.</p>
+      <div class="footer-socials">
+        <a href="https://tiktok.com/@gioshoes" target="_blank" aria-label="TikTok"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/></svg></a>
+        <a href="https://instagram.com/gioshoes" target="_blank" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://shopee.com.br/gioshoes" target="_blank" aria-label="Shopee" style="font-size:.95rem">🛍</a>
+      </div>
+    </div>
+    <div>
+      <p class="footer-col-title">Catálogo</p>
+      <ul class="footer-links">
+        <li><a href="#lancamentos">Lançamentos</a></li>
+        <li><a href="#casuais">Casuais</a></li>
+        <li><a href="#esportivos">Esportivos</a></li>
+        <li><a href="#infantil">Infantil</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Canais</p>
+      <ul class="footer-links">
+        <li><a href="https://gioshoes.myshopify.com" target="_blank">Shopify</a></li>
+        <li><a href="https://tiktok.com/@gioshoes" target="_blank">TikTok Shop</a></li>
+        <li><a href="https://instagram.com/gioshoes" target="_blank">Instagram</a></li>
+        <li><a href="https://shopee.com.br/gioshoes" target="_blank">Shopee</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Atendimento</p>
+      <ul class="footer-links">
+        <li><a href="https://api.whatsapp.com/send?phone=5562998469199" target="_blank">(62) 99846-9199</a></li>
+        <li><a href="#frete">Calcular frete</a></li>
+        <li><a href="#contato">Horários</a></li>
+        <li><a href="https://gioshoes.myshopify.com/pages/politica" target="_blank">Trocas e devoluções</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 Gio Shoes — Goiânia, Goiás. Todos os direitos reservados.</p>
+    <div class="footer-badges">
+      <span class="footer-badge">SSL Seguro</span>
+      <span class="footer-badge">Mercado Pago</span>
+      <span class="footer-badge">Drop Nacional</span>
+      <span class="footer-badge">Shopify</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // CEP mask
+  document.getElementById('fCep').addEventListener('input',function(){
+    let v=this.value.replace(/\D/g,'');
+    if(v.length>5)v=v.slice(0,5)+'-'+v.slice(5,8);
+    this.value=v;
+  });
+
+  // Frete
+  function calcFrete(){
+    const state=document.getElementById('fState').value;
+    const total=parseFloat(document.getElementById('fTotal').value)||0;
+    const result=document.getElementById('fResult');
+    const items=document.getElementById('fItems');
+    if(!state){showToast('Selecione um estado');return}
+    const gratis=total>=300;
+    let opts=[];
+    if(state==='GO'){
+      opts=[{n:'Motoboy — Goiânia',t:'Hoje, até 4h',p:'R$ 15,00'},{n:'Drop Nacional PAC',t:'2–3 dias úteis',p:gratis?'🎉 GRÁTIS':'R$ 18,00'}];
+    }else if(['SP','RJ','MG','DF'].includes(state)){
+      opts=[{n:'Drop Nacional PAC',t:'3–5 dias úteis',p:gratis?'🎉 GRÁTIS':'R$ 22,00'},{n:'SEDEX Express',t:'1–2 dias úteis',p:gratis?'🎉 GRÁTIS':'R$ 35,00'}];
+    }else if(['PR','SC','RS'].includes(state)){
+      opts=[{n:'Drop Nacional PAC',t:'4–6 dias úteis',p:gratis?'🎉 GRÁTIS':'R$ 24,00'},{n:'SEDEX Express',t:'2–3 dias úteis',p:gratis?'🎉 GRÁTIS':'R$ 38,00'}];
+    }else{
+      opts=[{n:'Drop Nacional PAC',t:'5–7 dias úteis',p:gratis?'🎉 GRÁTIS':'R$ 26,00'},{n:'SEDEX Express',t:'2–4 dias úteis',p:gratis?'🎉 GRÁTIS':'R$ 42,00'}];
+    }
+    items.innerHTML=opts.map(o=>`<div class="freight-result-item"><div><p class="freight-result-name">${o.n}</p><p class="freight-result-time">${o.t}</p></div><span class="freight-result-price">${o.p}</span></div>`).join('');
+    result.classList.add('visible');
+  }
+
+  // Filter tabs
+  document.querySelectorAll('.cat-tab').forEach(btn=>{
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.cat-tab').forEach(b=>b.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  // Hamburger
+  document.getElementById('hamburger').addEventListener('click',()=>{
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+
+  // Toast
+  function showToast(msg){
+    const t=document.getElementById('toast');
+    t.textContent=msg;t.classList.add('show');
+    setTimeout(()=>t.classList.remove('show'),3000);
+  }
+
+  // Reveal on scroll
+  const obs=new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(e.isIntersecting)e.target.classList.add('visible');
+  }),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
